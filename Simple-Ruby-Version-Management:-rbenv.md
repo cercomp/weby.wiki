@@ -35,7 +35,7 @@ $ cd ~/.rbenv/plugins/ruby-build
 Deslogue e logue novamente e proceda com a instalação do ruby.
 
 <pre>
-$ rbenv-install 
+$ rbenv install -l
 usage: rbenv install VERSION
        rbenv install /path/to/definition
 
@@ -73,7 +73,7 @@ Available versions:
 .
 .
 
-$ rbenv-install 2.0.0-p195
+$ rbenv install 2.0.0-p195
 ...
 
 $ rbenv global 2.0.0-p195
