@@ -1,1 +1,1 @@
-[Configurando ambiente de desenvolvimento: Rbenv](Simple Ruby Version Management: rbenv)
+[Configurando ambiente de desenvolvimento: Rbenv](https://github.com/cercomp/weby/wiki/Simple-Ruby-Version-Management:-rbenv)
