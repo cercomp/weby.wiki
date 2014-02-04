@@ -4,4 +4,4 @@
 
 [[Rebase feature branch with master|rebase-branch-with-master]]
 
-[[Using ActsToToggle in controller|acts-to-toggle]]
+[[Using ActsToToggle in controller|ActsToToggle]]
