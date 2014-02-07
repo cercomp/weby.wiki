@@ -5,3 +5,5 @@
 [[Rebase feature branch with master|rebase-branch-with-master]]
 
 [[Using ActsToToggle in controller|ActsToToggle]]
+
+[Como usar a gema gretel para criar breadcrumbs.](https://github.com/cercomp/weby/wiki/Usando-a-gema-gretel-para-os-breadcrumbs.)
