@@ -7,3 +7,5 @@
 [[Using ActsToToggle in controller|ActsToToggle]]
 
 [Como usar a gema gretel para criar breadcrumbs.](https://github.com/cercomp/weby/wiki/Usando-a-gema-gretel-para-os-breadcrumbs.)
+
+[Erro: gem install rb-readline](https://github.com/cercomp/weby/wiki/Problema-com-rb-readline)
