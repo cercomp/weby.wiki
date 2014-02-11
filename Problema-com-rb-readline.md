@@ -5,5 +5,6 @@ Quando o ruby lançar o seguinte erro:
 
 Faça o seguinte:
 
-# sudo apt-get install libreadline-dev
-$ CONFIGURE_OPTS="--with-readline" rbenv install 2.1.0
+`# sudo apt-get install libreadline-dev`
+
+`$ CONFIGURE_OPTS="--with-readline" rbenv install 2.1.0`
