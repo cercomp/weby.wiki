@@ -5,7 +5,7 @@ fonte: http://wiki.debian.org/Ruby
 h2. Antes da instalação é preciso instalar dependências.
 
 <pre>
-# aptitude install curl build-essential libssl-dev libreadline6 libreadline6-dev zlib1g-dev zlib1g libpq-dev libsqlite3-dev libmagickwand-dev libqtwebkit-dev git libqt4-dev
+# aptitude install curl build-essential libssl-dev libreadline6 libreadline6-dev zlib1g-dev zlib1g libpq-dev libsqlite3-dev libmagickwand-dev libqtwebkit-dev git libqt4-dev libreadline-dev
 </pre>
 
 h2. Dependências para o Redmine (apenas se for instalar o Redmine)
