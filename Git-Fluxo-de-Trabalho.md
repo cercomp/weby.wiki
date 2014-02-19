@@ -2,6 +2,7 @@
 Git é um sistema de versionamento de código fonte. Seu maior diferencial é: ser distribuído, rápido e seguro, bem como um possuir sistema de armazenamento otimizado.
 
 # Requisitos
+Em sistemas Linux GNU/Debian instale o pacote git.
 ``` bash
 # aptitude install git
 ```
