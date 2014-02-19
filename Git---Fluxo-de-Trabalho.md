@@ -35,10 +35,14 @@ Criar um arquivo `~/.gitconfig` no home do seu usuário.
 1. Enviar as alterações para o servidor remoto
 
 Finalizada a tarefa fazer:
-1. Rebase com a master. Instruções em https://github.com/cercomp/weby/wiki/Rebase-branch-with-master
+
+* Rebase com a master. Instruções em https://github.com/cercomp/weby/wiki/Rebase-branch-with-master
 
 Solicitar inserção da funcionalidade no ramo principal (pull-request)
-1. Utilizar o link do github.
+
+* Utilizar o link do github.
+
+Feito o pull-request outros desenvolvedores revisarão o código e aprovarão o commit.
 
 # Comandos comuns
 #### Clone do projeto
