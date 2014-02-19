@@ -38,7 +38,7 @@ Finalizada a tarefa fazer:
 
 * Rebase com a master. Instruções em https://github.com/cercomp/weby/wiki/Rebase-branch-with-master
 
-Solicitar inserção da funcionalidade no ramo principal (pull-request)
+Solicitar inserção da funcionalidade no ramo principal (pull-request) colocando na descrição a referência para a tarefa. Exemplo: Resolve #13.
 
 * Utilizar o link do github.
 
