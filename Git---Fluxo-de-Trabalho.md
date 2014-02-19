@@ -24,13 +24,22 @@ Criar um arquivo `~/.gitconfig` no home do seu usuário.
   default = simple
 ```
 # Fluxo de trabalho
+1. Selecionar uma tarefa que deseja trabalhar caso não esteja atribuída.
+1. Acessar o ramo principal (master)
+1. Baixar as modificações remotas e inseri-las localmente
+1. Criar um novo galho
+1. Implementar as modificações/inserções/exclusões.
+1. Adicionar os arquivos alterados que serão registrados
+1. Registrar as alterações (commit)
+1. Baixar as modificações remotas e inseri-las localmente
+1. Enviar as alterações para o servidor remoto
 
-# Outros comandos comuns
+# Comandos comuns
 #### Clone do projeto
 ```
 git clone https://github.com/cercomp/weby.git
 ```
-#### Listar ramos (branches)
+#### Listar galhos (branches)
 ```
 git branch -av
 ```
@@ -38,11 +47,15 @@ ou se preferir o alias
 ```
 git br
 ```
-#### Criar um novo ramo
+#### Acessar um galho
+```
+git checkout <nome-do-galho>
+```
+#### Criar um novo galho
 ```
 git checkout -b nome-da-branch origin/branch-remota
 ```
-Padronizamos o uso do número da tarefa do github seguido de traço exemplo: 13-atualizar_bootstrap
+Padronizamos o uso do número da tarefa do github seguido de traço exemplo: 13_atualizar_bootstrap
 
 #### Ver arquivos alterados
 ```
@@ -60,7 +73,7 @@ git commit -m "Registro descritivos das alterações efetuadas."
 ```
 git pull --rebase
 ```
-Para fazer rebase com a master siga as instruções em 
+Para fazer rebase com a master siga as instruções em https://github.com/cercomp/weby/wiki/Rebase-branch-with-master
 #### Enviar as alterações para o servidor remoto
 ```
 git push
