@@ -1,9 +1,7 @@
-# Passo a passo de instalação para Rails (versão 3)
-
+# Passo a passo de instalação para Rails
 Roteiro baseado em um sistema Debian 7 (jessie).
 
 ## Pré-requisitos
-
 Instalando dependências
 <pre>
 # aptitude install subversion postgresql-9.1 libpgsql-ruby ruby1.8 ruby1.8-dev imagemagick libopenssl-ruby libzlib-ruby libpq-dev libncurses5-dev libreadline5-dev libqt4-dev
