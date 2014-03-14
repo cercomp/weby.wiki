@@ -4,7 +4,7 @@ Roteiro baseado em um sistema Debian 7 (jessie).
 ## Pré-requisitos
 Instalando dependências
 <pre>
-# aptitude install subversion postgresql-9.1 libpgsql-ruby imagemagick libopenssl-ruby libzlib-ruby libpq-dev libncurses5-dev libreadline5-dev libqt4-dev
+# aptitude install subversion postgresql-9.3 libpgsql-ruby imagemagick libopenssl-ruby libzlib-ruby libpq-dev libncurses5-dev libreadline5-dev libqt4-dev
 </pre>
 
 Instale o ruby 2.1 através de um gerenciador de ambiente Ruby.
