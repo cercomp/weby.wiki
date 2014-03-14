@@ -4,5 +4,8 @@
 * http://railsapps.github.io/tutorial-rails-devise-rspec-cucumber.html 
 * https://github.com/plataformatec/devise/wiki/How-To:-Test-with-Capybara
 
-### Criando Testes para o Weby
-TODO
+### Ambiente de Testes 
+* TODO
+
+### Criando Testes 
+* TODO
