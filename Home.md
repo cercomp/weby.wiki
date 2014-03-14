@@ -10,8 +10,7 @@
 ### Como contribuir
 * [[Git - Fluxo de trabalho|Git Fluxo de trabalho]]
 * [[Rebase feature branch with master|rebase-branch-with-master]]
-#### Testes
-* [Links sobre testes](https://github.com/cercomp/weby/wiki/Links-sobre-testes)
+* [Testes](https://github.com/cercomp/weby/wiki/Links-sobre-testes)
 
 ### Documentação interna do Weby
 * [[Using ActsToToggle in controller|ActsToToggle]]
