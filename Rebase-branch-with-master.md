@@ -11,6 +11,6 @@ $ git rebase master
 # git add <file_path>
 # git rebase --continue
 
-$ git push --force
+$ git push --force origin <feature_branch>
 ```
 
