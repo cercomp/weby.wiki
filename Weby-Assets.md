@@ -1,5 +1,3 @@
-### Weby Assets
-
 É a biblioteca de assets para ser usada nos layouts do weby. Aplica estilo nos `labels` e nos `icons` usado no html gerado pelo weby.
 
 O objetivo dessa biblioteca é ter centralizado todo estilo para os recursos que o weby gera e necessita que esses sejam estilizados, independente do layout usado e se ele usa ou não alguma biblioteca de estilo (eg. bootstrap).
