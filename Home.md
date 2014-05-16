@@ -15,3 +15,4 @@
 ### Documentação interna do Weby
 * [[Using ActsToToggle in controller|ActsToToggle]]
 * [Como usar a gema gretel para criar breadcrumbs.](https://github.com/cercomp/weby/wiki/Usando-a-gema-gretel-para-os-breadcrumbs.)
+* [[Weby Assets]]
