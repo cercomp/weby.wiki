@@ -12,6 +12,8 @@
 * [[Rebase feature branch with master|rebase-branch-with-master]]
 * [Testes](https://github.com/cercomp/weby/wiki/Links-sobre-testes)
 
+Estamos usando o [Hound](https://houndci.com) para fazer review dos pull requests, ele segue o code style da [thoughtbot/guides](https://github.com/thoughtbot/guides)
+
 ### Documentação interna do Weby
 * [[Using ActsToToggle in controller|ActsToToggle]]
 * [Como usar a gema gretel para criar breadcrumbs.](https://github.com/cercomp/weby/wiki/Usando-a-gema-gretel-para-os-breadcrumbs.)
