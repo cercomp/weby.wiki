@@ -1,4 +1,4 @@
-h1. Simple Ruby Version Management: rbenv
+h1. Simple Ruby Version Management (rbenv)
 
 fonte: http://wiki.debian.org/Ruby
 
