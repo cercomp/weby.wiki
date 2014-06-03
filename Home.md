@@ -4,7 +4,7 @@
 
 ### Instalação 
 * [[Instalação do sistema base|install_base]]
-* [Configurando ambiente de desenvolvimento: Rbenv](https://github.com/cercomp/weby/wiki/Simple-Ruby-Version-Management-(rbenv))
+* [Configurando ambiente de desenvolvimento (rbenv)](https://github.com/cercomp/weby/wiki/Simple-Ruby-Version-Management-(rbenv))
 * [Erro: gem install rb-readline](https://github.com/cercomp/weby/wiki/Problema-com-rb-readline)
 
 ### Como contribuir
