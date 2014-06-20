@@ -7,6 +7,15 @@ Instalando dependências
 # aptitude install subversion postgresql-9.3 libpgsql-ruby imagemagick libopenssl-ruby libzlib-ruby libpq-dev libncurses5-dev libreadline5-dev libqt4-dev
 </pre>
 
+Para instalar as dependências acima no Ubuntu 14.04:
+<pre>
+# sudo gedit /etc/apt/sources.list
+Acrescente a linha:
+# deb http://us.archive.ubuntu.com/ubuntu lucid main universe
+Salve e execute o comando abaixo:
+# sudo apt-get update
+</pre>
+
 Instale o ruby 2.1 através de um gerenciador de ambiente Ruby.
 "RBenv":https://github.com/cercomp/weby/wiki/Simple-Ruby-Version-Management-(rbenv)
 
