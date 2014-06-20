@@ -8,7 +8,7 @@ Instalando dependências
 </pre>
 
 Instale o ruby 2.1 através de um gerenciador de ambiente Ruby.
-"RBenv":https://softifes.cercomp.ufg.br/projects/weby/wiki/Over_rbenv
+"RBenv":https://github.com/cercomp/weby/wiki/Simple-Ruby-Version-Management-(rbenv)
 
 ## Código Fonte do Weby
 <pre>
