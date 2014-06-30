@@ -9,11 +9,7 @@ Instalando dependências
 
 Para instalar as dependências acima no Ubuntu 14.04:
 <pre>
-# sudo gedit /etc/apt/sources.list
-Acrescente a linha:
-# deb http://us.archive.ubuntu.com/ubuntu lucid main universe
-Salve e execute o comando abaixo:
-# sudo apt-get update
+https://gorails.com/setup/ubuntu/14.04
 </pre>
 
 Instale o ruby 2.1 através de um gerenciador de ambiente Ruby.
