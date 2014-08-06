@@ -55,12 +55,12 @@ Available versions:
 .
 .
 
-$ rbenv-install 2.1.0
+$ rbenv install 2.1.2
 ...
 
-$ rbenv global 2.1.0
+$ rbenv global 2.1.2
 $ ruby -v
-ruby 2.1.0p0 (2013-12-25 revision 44422) [x86_64-linux]
+ruby 2.1.2p95 (2014-05-08 revision 45877) [x86_64-linux]
 </pre>
 
 h2. Removendo a instalação antiga do RVM [Opcional]
