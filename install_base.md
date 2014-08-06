@@ -46,7 +46,7 @@ Reiniciar o banco:
 $ sudo /etc/init.d/postgresql-9.x restart
 </pre>
 
-Configurando o arquivo ../weby/conf/database.yml (As mesmas configurações devem ser aplicadas a test e production)
+Configurando o arquivo ../weby/config/database.yml (As mesmas configurações devem ser aplicadas a test e production)
 <pre>
 development:
   adapter: postgresql
