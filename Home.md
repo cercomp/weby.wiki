@@ -2,19 +2,19 @@
 
 ## Development Info / Informações para desenvolvedores
 
-### Instalação 
-* [[Instalação do sistema base|install_base]]
-* [Configurando ambiente de desenvolvimento (rbenv)](https://github.com/cercomp/weby/wiki/Simple-Ruby-Version-Management-(rbenv))
-* [Erro: gem install rb-readline](https://github.com/cercomp/weby/wiki/Problema-com-rb-readline)
+### Instalation
+* [[Instalation from base system|install_base]]
+* [Configuring development environment (rbenv)](https://github.com/cercomp/weby/wiki/Simple-Ruby-Version-Management-(rbenv))
+* [Error: gem install rb-readline](https://github.com/cercomp/weby/wiki/Problema-com-rb-readline)
 
-### Como contribuir
-* [[Git - Fluxo de trabalho|Git Fluxo de trabalho]]
+### How contribute
+* [[Git - Workflow|Git Workflow]]
 * [[Rebase feature branch with master|rebase-branch-with-master]]
-* [Testes](https://github.com/cercomp/weby/wiki/Links-sobre-testes)
+* [Tests](https://github.com/cercomp/weby/wiki/Links-sobre-testes)
 
-Estamos usando o [Hound](https://houndci.com) para fazer review dos pull requests, ele segue o code style da [thoughtbot/guides](https://github.com/thoughtbot/guides)
+We use [Hound](https://houndci.com) to review all pull requests, which follow the code style of [thoughtbot/guides](https://github.com/thoughtbot/guides)
 
-### Documentação interna do Weby
+### Weby's internal documentation
 * [[Using ActsToToggle in controller|ActsToToggle]]
-* [Como usar a gema gretel para criar breadcrumbs.](https://github.com/cercomp/weby/wiki/Usando-a-gema-gretel-para-os-breadcrumbs.)
+* [How to user the gretel gem to create breadcrumbs.](https://github.com/cercomp/weby/wiki/Usando-a-gema-gretel-para-os-breadcrumbs.)
 * [[Weby Assets]]
