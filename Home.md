@@ -1,6 +1,6 @@
 # Weby
 
-## Development Info / Informações para desenvolvedores
+## Development Info
 
 ### Instalation
 * [[Instalation from base system|install_base]]
