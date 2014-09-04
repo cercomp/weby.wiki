@@ -92,7 +92,7 @@ Modify the file '.git/config'
   url = https://github.com/cercomp/weby.git
 </pre>
 
-## Starting rails server
+## Starting the rails server
 <pre>
 $ rails s -p3000
 </pre>
@@ -101,5 +101,5 @@ $ rails s -p3000
 
 Access the URL below from your favorite browser
 <pre>
-lvh.me:3000
+http://lvh.me:3000
 </pre>
