@@ -8,9 +8,9 @@ source: http://wiki.debian.org/Ruby
 # aptitude install curl build-essential libssl-dev libreadline6 libreadline6-dev zlib1g-dev zlib1g libpq-dev libsqlite3-dev libmagickwand-dev libqtwebkit-dev git libqt4-dev libreadline-dev libxslt-dev
 </pre>
 
-## Debian 7 - Wheezy
+## Installing rbenv on Debian 7 (wheezy)
 
-Installing rbenv
+Downloading and configuring rbenv
 
 <pre>
 $ git clone https://github.com/sstephenson/rbenv.git ~/.rbenv
