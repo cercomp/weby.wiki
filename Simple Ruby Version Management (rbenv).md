@@ -2,7 +2,9 @@
 
 source: http://wiki.debian.org/Ruby
 
-## Before installing rbenv, run the command below to install the dependecies.
+## System requisites
+
+Before installing rbenv, run the command below to install the dependencies.
 
 <pre>
 # aptitude install curl build-essential libssl-dev libreadline6 libreadline6-dev zlib1g-dev zlib1g libpq-dev libsqlite3-dev libmagickwand-dev libqtwebkit-dev git libqt4-dev libreadline-dev libxslt-dev
@@ -30,32 +32,47 @@ Log-off the root account and continue the installation as the single user used b
 
 <pre>
 $ rbenv install -l
-usage: rbenv install VERSION
-       rbenv install /path/to/definition
-
-Available versions:
-.
-.
-.
-  2.0.0-dev
-  2.0.0-p0
-  2.0.0-p195
-  2.0.0-preview1
-  2.0.0-preview2
-  2.0.0-rc1
-  2.0.0-rc2
-  2.1.0
-.
-.
-.
-
-$ rbenv install 2.1.2
-...
-
-$ rbenv global 2.1.2
-$ ruby -v
-ruby 2.1.2p95 (2014-05-08 revision 45877) [x86_64-linux]
 </pre>
+
+> usage: rbenv install VERSION
+
+>       rbenv install /path/to/definition
+
+> Available versions:
+
+> ...
+
+> ...
+
+>  2.0.0-dev
+
+>  2.0.0-p0
+
+>  2.0.0-p195
+
+>  2.0.0-preview1
+
+>  2.0.0-preview2
+
+>  2.0.0-rc1
+
+>  2.0.0-rc2
+
+>  2.1.0
+
+> ...
+
+> ...
+
+<pre>
+$ rbenv install 2.1.2
+$ rbenv global 2.1.2
+</pre>
+<pre>
+$ ruby -v
+</pre>
+
+> ruby 2.1.2p95 (2014-05-08 revision 45877) [x86_64-linux]
 
 ## Remove old RVM installation [Optional]
 
