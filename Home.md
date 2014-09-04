@@ -10,7 +10,7 @@
 ### How contribute
 * [[Git - Workflow|Git Workflow]]
 * [[Rebase feature branch with master|rebase-branch-with-master]]
-* [Tests](https://github.com/cercomp/weby/wiki/Links-sobre-testes)
+* [Tests](https://github.com/cercomp/weby/wiki/Links-about-tests)
 
 We use [Hound](https://houndci.com) to review all pull requests, which follow the code style of [thoughtbot/guides](https://github.com/thoughtbot/guides)
 
