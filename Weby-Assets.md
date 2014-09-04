@@ -4,7 +4,7 @@ Its function is centralize all style of resources that need to be stylized, rega
 
 #### Labels
 
-To apply a style on a label, is used a class "weby-label" with one of the color styles listed below:
+To apply a style on a label, is used the class "weby-label" with one of the color styles listed below:
 
 `default` `primary` `success` `info` `warning` `danger`
 
