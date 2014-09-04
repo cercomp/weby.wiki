@@ -1,4 +1,4 @@
-Is the assets library to be used in layouts from Weby. It applies style on 'labels' and 'icons' used on html code made by Weby.
+Is the assets library to be used in Weby layouts. It applies style on 'labels' and 'icons' used on html code made by Weby.
 
 Its function is centralize all style of resources that need to be stylized, regardless the layout used or the use of other style library (eg: bootstrap).
 
