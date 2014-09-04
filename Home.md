@@ -16,5 +16,5 @@ We use [Hound](https://houndci.com) to review all pull requests, which follow th
 
 ### Weby's internal documentation
 * [[Using ActsToToggle in controller|ActsToToggle]]
-* [How to user the gretel gem to create breadcrumbs.](https://github.com/cercomp/weby/wiki/Usando-a-gema-gretel-para-os-breadcrumbs.)
+* [How to user the gretel gem to create breadcrumbs.](https://github.com/cercomp/weby/wiki/Using-gretel-gem-to-breadcrumbs)
 * [[Weby Assets]]
