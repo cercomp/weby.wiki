@@ -63,7 +63,7 @@ Run bundle to install the required gems of Weby
 <pre>
 $ bundle install
 </pre>
-If the code above didn't work, use this code:
+If the command above didn't work, execute these commands:
 <pre>
 $ gem install bundler
 $ rbenv rehash
