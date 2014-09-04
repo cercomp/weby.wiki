@@ -17,9 +17,15 @@ Install ruby 2.1 from a Ruby environment manager. For example, rbenv:
 https://github.com/cercomp/weby/wiki/Simple-Ruby-Version-Management-(rbenv)
 </pre>
 
-## Downloading Weby source code from git
+## Download the Weby source code from git
 <pre>
 $ git clone https://github.com/cercomp/weby.git
+</pre>
+
+After downloading, get in the weby directory:
+
+<pre>
+$ cd weby
 </pre>
 
 ## Configuring database
@@ -30,7 +36,7 @@ $ su -
 # su postgres
 </pre>
 
-Execute the commands below to create a database and an user to access it. In this example, database name and user name are weby.
+Execute the commands below to create a PostgreSQL user and give it permission to create a database. In this example, the user name is weby.
 <pre>
 psql
 CREATE USER weby ENCRYPTED PASSWORD 'your_pass';
@@ -48,7 +54,7 @@ Restart the database daemon:
 $ sudo /etc/init.d/postgresql restart
 </pre>
 
-Configuring the file ../weby/config/database.yml (The same configurations should be applied to test and production environments)
+Configure the file ./config/database.yml (The same configurations should be applied to test and production environments)
 <pre>
 development:
   adapter: postgresql
@@ -63,12 +69,14 @@ Run bundle to install the required gems of Weby
 <pre>
 $ bundle install
 </pre>
+
 If the command above didn't work, execute these commands:
 <pre>
 $ gem install bundler
 $ rbenv rehash
 $ bundle install
 </pre>
+
 Creating the database
 <pre>
 $ rake db:create
