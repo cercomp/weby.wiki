@@ -24,7 +24,7 @@ Example:
 
 #### Icons
 
-To use the icons, just use the rails helper
+To use icons, just use the rails helper
 
 ``` erb
 <%# Print the icon %>
