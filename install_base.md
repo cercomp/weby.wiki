@@ -1,52 +1,54 @@
-# Passo a passo de instalação para Rails
-Roteiro baseado em um sistema Debian 7 (jessie).
+# Rails installation HowTo
+Tutorial based on a GNU/Linux Debian 7 (jessie) installation with PostgreSQL 9.3 server.
 
-## Pré-requisitos
-Instalando dependências
+## Requeriments
+Installing dependencies
 <pre>
 # aptitude install subversion postgresql-9.3 libpgsql-ruby imagemagick libopenssl-ruby libzlib-ruby libpq-dev libncurses5-dev libreadline5-dev libqt4-dev
 </pre>
 
-Para instalar as dependências acima no Ubuntu 14.04:
+To install the dependecies above on Ubuntu 14.04, follow this guide:
 <pre>
 https://gorails.com/setup/ubuntu/14.04
 </pre>
 
-Instale o ruby 2.1 através de um gerenciador de ambiente Ruby.
-"RBenv":https://github.com/cercomp/weby/wiki/Simple-Ruby-Version-Management-(rbenv)
+Install ruby 2.1 from a Ruby environment manager. For example, rbenv:
+<pre>
+https://github.com/cercomp/weby/wiki/Simple-Ruby-Version-Management-(rbenv)
+</pre>
 
-## Código Fonte do Weby
+## Downloading Weby source code from git
 <pre>
 $ git clone https://github.com/cercomp/weby.git
 </pre>
 
-## Configurando banco de dados
+## Configuring database
 
-Logar como usuário root e transformar em um usuário postgres
+Log-in as root and switch the user to postgres
 <pre>
 $ su -
 # su postgres
 </pre>
 
-Como usuário postgres execute os seguintes comandos para criar o usuário e banco weby
+Execute the commands below to create a database and an user to access it. In this example, database name and user name are weby.
 <pre>
 psql
-CREATE USER weby ENCRYPTED PASSWORD 'sua_senha';
+CREATE USER weby ENCRYPTED PASSWORD 'your_pass';
 ALTER USER weby CREATEDB;
 </pre>
 
-Alterar de "ident" para "md5" a linha abaixo do arquivo /etc/postgresql/9.x/main/pg_hba.conf
+For local connections, alter the "ident" column from "peer" to "md5" in the file /etc/postgresql/9.x/main/pg_hba.conf
 <pre>
 # "local" is for Unix domain socket connections only
 local   all         all                               md5
 </pre>
 
-Reiniciar o banco:
+Restart the database daemon:
 <pre>
-$ sudo /etc/init.d/postgresql-9.x restart
+$ sudo /etc/init.d/postgresql restart
 </pre>
 
-Configurando o arquivo ../weby/config/database.yml (As mesmas configurações devem ser aplicadas a test e production)
+Configuring the file ../weby/config/database.yml (The same configurations should be applied to test and production environments)
 <pre>
 development:
   adapter: postgresql
@@ -54,27 +56,27 @@ development:
   database: weby
   pool: 5
   username: weby
-  password: sua_senha
+  password: your_pass
 </pre>
 
-Instalar as gems necessárias para a aplicação
+Run bundle to install the required gems of Weby
 <pre>
 $ bundle install
 </pre>
-Caso o comando acima não funcione, utilize o seguinte código
+If the code above didn't work, use this code:
 <pre>
 $ gem install bundler
 $ rbenv rehash
 $ bundle install
 </pre>
-Criar a base de dados
+Creating the database
 <pre>
 $ rake db:create
 $ rake db:migrate
 $ rake db:seed
 </pre>
 
-Alterar o arquivo '.git/config'
+Modify the file '.git/config'
 
 <pre>
 [remote "origin"]
@@ -82,14 +84,14 @@ Alterar o arquivo '.git/config'
   url = https://github.com/cercomp/weby.git
 </pre>
 
-## Subir o servidor de páginas
+## Starting rails server
 <pre>
 $ rails s -p3000
 </pre>
 
-## Verificar no navegador
+## Checking in the browser
 
-Execute no seu navegador favorito
+Access the URL below from your favorite browser
 <pre>
 lvh.me:3000
 </pre>
