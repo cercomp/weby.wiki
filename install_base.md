@@ -1,4 +1,4 @@
-# Rails installation HowTo
+# Weby and Rails installation HowTo
 Tutorial based on a GNU/Linux Debian 7 (jessie) installation with PostgreSQL 9.3 server.
 
 ## Requeriments
