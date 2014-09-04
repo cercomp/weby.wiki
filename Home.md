@@ -5,7 +5,7 @@
 ### Instalation
 * [[Instalation from base system|install_base]]
 * [Configuring development environment (rbenv)](https://github.com/cercomp/weby/wiki/Simple-Ruby-Version-Management-(rbenv))
-* [Error: gem install rb-readline](https://github.com/cercomp/weby/wiki/Problema-com-rb-readline)
+* [Error: gem install rb-readline](https://github.com/cercomp/weby/wiki/rb-readline-problem)
 
 ### How contribute
 * [[Git - Workflow|Git Workflow]]
