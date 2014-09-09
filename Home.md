@@ -12,7 +12,7 @@
 * [[Rebase feature branch with master|rebase-branch-with-master]]
 * [Tests](https://github.com/cercomp/weby/wiki/Links-about-tests)
 
-We use [Hound](https://houndci.com) to review all pull requests, which follow the code style of [thoughtbot/guides](https://github.com/thoughtbot/guides)
+We use [Hound](https://houndci.com) to review all pull requests, which follows the code style of [thoughtbot/guides](https://github.com/thoughtbot/guides)
 
 ### Weby's internal documentation
 * [[Using ActsToToggle in controller|ActsToToggle]]
