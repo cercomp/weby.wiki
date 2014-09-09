@@ -1,5 +1,3 @@
-# Simple Ruby Version Management (rbenv)
-
 source: http://wiki.debian.org/Ruby
 
 ## System requisites
