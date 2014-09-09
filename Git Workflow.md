@@ -2,7 +2,7 @@
 Git is a source code version control system. It's biggest differential is: being distributed, fast and safe, as well as having an opitmized storage system.
 
 # Requirements
-On Linux Operating Systems it's necessary to install it's package.
+On Linux Operating Systems it's necessary to install its package.
 ``` bash
 # aptitude install git
 ```
