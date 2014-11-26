@@ -97,3 +97,7 @@ git checkout <file-name>
 ```
 git diff <file-name>
 ```
+#### Update local branches
+```
+git remote update --prune
+```
