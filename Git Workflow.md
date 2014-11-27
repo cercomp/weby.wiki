@@ -19,6 +19,9 @@ Create a file named `~/.gitconfig` on your home directory.
   br = branch -av
 [pull]
   rebase = true
+[format]
+  pretty = oneline
+  abbrev-commit = true
 [branch]
   autosetuprebase = always
 [push]
