@@ -80,7 +80,7 @@ $ bundle install
 Creating the database
 <pre>
 $ rake db:create
-$ rake db:migrate
+$ rake db:schema:load
 $ rake db:seed
 </pre>
 
