@@ -1,5 +1,4 @@
 #### Creating an engine or extension
-
 rails plugin new vendor/engines/[engine_name] --full
 
 #### Creating init.rb in engine_name folder
@@ -37,3 +36,6 @@ _class Engine < ::Rails::Engine_
       end
     end
 ```
+
+#### Creating routes
+To define routes, create a **routes.rb** file vendor/engines/[engine_name]/lib/[engine-name]
