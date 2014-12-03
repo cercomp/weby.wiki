@@ -38,4 +38,4 @@ _class Engine < ::Rails::Engine_
 ```
 
 #### Creating routes
-To define routes, create a **routes.rb** file vendor/engines/[engine_name]/lib/[engine-name]
+To define routes, create a **routes.rb** file in vendor/engines/[engine_name]/lib/[engine-name]
