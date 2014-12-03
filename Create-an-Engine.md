@@ -14,7 +14,8 @@ require 'weby'
 
 #### Configuring engine.rb 
 In engine_name folder, open **engine.rb** file (in lib/engine_name)
-module engine_name
+
+   module engine_name
    class Engine < ::Rails::Engine
 ##### Add the lines below
 ```
