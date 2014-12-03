@@ -16,7 +16,7 @@ require 'weby'
 In engine_name folder, open **engine.rb** file (in lib/engine_name)
 module engine_name
    class Engine < ::Rails::Engine
-# Add the lines below
+##### Add the lines below
 ```
     mod = engine_name
     engine_name(generate_railtie_name(mod.name))
