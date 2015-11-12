@@ -8,9 +8,8 @@
     RUN bundle install
     RUN cp config/secrets.yml.example config/secrets.yml
     RUN cp config/database.yml.example config/database.yml
-    CMD export SECRET_KEY_BASE=`bundle exec rake secret`
     ENV RAILS_ENV=production
     RUN bundle exec rake assets:precompile --trace
-    CMD ["rails","s","-b","0.0.0.0", "-p", "3000"]
-    # SECRET_KEY_BASE=$(rake secret)
-    # docker run -it -p 3000:3000 -e SECRET_KEY_BASE=$SECRET_KEY_BASE -e PG_DB=weby -e PG_USER=weby -e PG_PASS=password -e PG_HOST=your.database.ip -e PG_PORT=5432 faraohh/weby:latest
+    CMD export SECRET_KEY_BASE=`bundle exec rake secret`
+    CMD rails s -b 0.0.0.0 -p 3000
+    # docker run -it -p $PORT:$PORT -e SECRET_KEY_BASE=$SECRET_KEY_BASE -e PG_DB=$PG_DB -e PG_USER=$PG_USER -e PG_PASS=$PG_PASS -e PG_HOST=$PG_HOST -e PG_PORT=$PG_PORT -e PORT=$PORT faraohh/weby:latest
