@@ -83,6 +83,11 @@ $ rbenv rehash
 $ bundle install
 </pre>
 
+Move file the config email before create the database:
+<pre>
+$ mv config/initializers/email.rb config/
+</pre>
+
 Creating the database
 <pre>
 $ rake db:create
@@ -90,7 +95,12 @@ $ rake db:schema:load
 $ rake db:seed
 </pre>
 
-Modify the file '.git/config'
+Back the email config file:
+<pre>
+$ mv config/email.rb config/initializers/
+</pre>
+
+If necessary, modify the file '.git/config'
 
 <pre>
 [remote "origin"]
