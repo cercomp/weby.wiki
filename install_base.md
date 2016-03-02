@@ -17,17 +17,6 @@ Install ruby 2.1 from a Ruby environment manager. For example, rbenv:
 https://github.com/cercomp/weby/wiki/Simple-Ruby-Version-Management-(rbenv)
 </pre>
 
-## Download the Weby source code from git
-<pre>
-$ git clone https://github.com/cercomp/weby.git
-</pre>
-
-After downloading, get in the weby directory:
-
-<pre>
-$ cd weby
-</pre>
-
 ## Configuring database
 
 Log-in as root and switch the user to postgres
@@ -54,10 +43,31 @@ Restart the database daemon:
 $ sudo /etc/init.d/postgresql restart
 </pre>
 
+## Download the Weby source code from git
+<pre>
+$ git clone https://github.com/cercomp/weby.git
+</pre>
+
+After downloading, get in the weby directory:
+
+<pre>
+$ cd weby
+</pre>
+
 Copy the file example to reflect the original content, in this using the environment configs (production, development or test).
 <pre>
 $ cp config/database.yml.example config/database.yml
+$ cp config/secrets.yml.example config/secrets.yml
 </pre>
+
+Set the environment variables.
+$ export RAILS_ENV = "Your env name. Ex.: production"
+$ export PG_USER = "Your DB user name. Ex.: weby"
+$ export PG_PASS = "Your DB password. Ex.: W34db#"
+$ export PG_HOST = "Your Host IP. Ex.: db.domain.com"
+$ export PG_DB = "Your DB name. Ex.: weby"
+$ export PG_PORT = "Your DB port. Ex.: 5432"
+$ export SECRET_KEY_BASE = "The secret hash, using: $ rake secret. ex.: d42f89e05bca1a1..."
 
 Run bundle to install the required gems of Weby
 <pre>
