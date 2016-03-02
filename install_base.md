@@ -4,7 +4,7 @@ Tutorial based on a GNU/Linux Debian 7 (jessie) installation with PostgreSQL 9.3
 ## Requeriments
 Installing dependencies
 <pre>
-# aptitude install subversion postgresql-9.3 libpgsql-ruby imagemagick libopenssl-ruby libzlib-ruby libpq-dev libncurses5-dev libreadline5-dev libqt4-dev libffi-dev
+# aptitude install git imagemagick libpq-dev libncurses5-dev libffi-dev curl build-essential libssl-dev libreadline6-dev zlib1g-dev zlib1g libsqlite3-dev libmagickwand-dev libqtwebkit-dev libqt4-dev libreadline-dev libxslt-dev ghostscript ntpdate
 </pre>
 
 To install the dependecies above on Ubuntu 14.04, follow this guide:
