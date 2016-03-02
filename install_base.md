@@ -54,15 +54,9 @@ Restart the database daemon:
 $ sudo /etc/init.d/postgresql restart
 </pre>
 
-Configure the file ./config/database.yml (The same configurations should be applied to test and production environments)
+Copy the file example to reflect the original content, in this using the environment configs (production, development or test).
 <pre>
-development:
-  adapter: postgresql
-  encoding: UTF-8
-  database: weby
-  pool: 5
-  username: weby
-  password: your_pass
+$ cp config/database.yml.example config/database.yml
 </pre>
 
 Run bundle to install the required gems of Weby
