@@ -61,6 +61,7 @@ $ cp config/secrets.yml.example config/secrets.yml
 </pre>
 
 Set the environment variables.
+<pre>
 $ export RAILS_ENV = "Your env name. Ex.: production"
 $ export PG_USER = "Your DB user name. Ex.: weby"
 $ export PG_PASS = "Your DB password. Ex.: W34db#"
@@ -68,6 +69,7 @@ $ export PG_HOST = "Your Host IP. Ex.: db.domain.com"
 $ export PG_DB = "Your DB name. Ex.: weby"
 $ export PG_PORT = "Your DB port. Ex.: 5432"
 $ export SECRET_KEY_BASE = "The secret hash, using: $ rake secret. ex.: d42f89e05bca1a1..."
+</pre>
 
 Run bundle to install the required gems of Weby
 <pre>
