@@ -54,6 +54,8 @@ After downloading, get in the weby directory:
 $ cd weby
 </pre>
 
+## Configuring Weby
+
 Copy the file example to reflect the original content, in this using the environment configs (production, development or test).
 <pre>
 $ cp config/database.yml.example config/database.yml
