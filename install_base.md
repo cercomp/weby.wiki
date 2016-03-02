@@ -97,6 +97,11 @@ $ rake db:schema:load
 $ rake db:seed
 </pre>
 
+For the production environment run:
+<pre>
+$ rake assets:precompile
+</pre>
+
 Back the email config file:
 <pre>
 $ mv config/email.rb config/initializers/
