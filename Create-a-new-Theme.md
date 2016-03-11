@@ -49,7 +49,7 @@ pt-BR:
         bottom:             " Inferior "
 ```
 
-### Config YAML files
+### YAML Config files
 #### extensions.yml
 A list with the extensions to be installed in the following format:
 ```
@@ -79,4 +79,70 @@ placeholders:
 
 #### components.yml
 Components divided by placeholders, with their respective settings.
+```
+first_place:
+  -
+    name: 'gov_bar'
+    settings: '{:background => "#7F7F7F"}'
+    position: 1
+    publish: true
+top:
+  -
+    name: 'image'
+    settings: '{:size=>"o", :width=>"", :height=>"", :url=>"/", :repository_id=>"", :html_class => "header", :new_tab=>"0"}'
+    position: 1
+    alias: "Cabeçalho(Topo)"
+    publish: true
+  -
+    name: 'menu'
+    settings: "{:menu_id => \"%{menu_id}\"}"
+    position: 2
+    publish: true
+    menu:
+      name: "Menu Superior"
+left:
+  -
+    name: 'menu'
+    settings: "{:menu_id => \"%{menu_id}\"}"
+    position: 1
+    publish: true
+    menu:
+      name: "Menu Esquerdo"
+right:
+  -
+    settings: '{:html_class=>"portalbusca"}'
+    name: components_group
+    position: 2
+    publish: true
+    alias: Portal Busca
+    children:
+      -
+        settings: '{:width=>"140", :align=>"right"}'
+        name: search_box
+        position: 1
+        publish: true
+bottom:
+  -
+    name: 'text'
+    settings: "{:body => %{default_footer}, :html_class => \"footer\"}"
+    position: 2
+    alias: 'Rodapé'
+    publish: true
+home:
+  -
+    name: 'front_news'
+    settings: '{:quant => "5"}'
+    position: 1
+    publish: true
+```
+Each component list is grouped by placeholder name. These are the components that will be inserted when the theme is applied.
 
+### Layout
+The first line of the layout file must initialize the components:
+```
+<% load_components %>
+```
+The locale must be set in the html tag
+```
+<html lang="<%= current_locale %>">
+```
