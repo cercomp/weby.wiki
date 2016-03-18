@@ -146,3 +146,61 @@ The locale must be set in the html tag
 ```
 <html lang="<%= current_locale %>">
 ```
+When using ruby tags, you have access to the `current_site` object. This object has attributes like title, description, etc
+```
+<head>
+    <title><%= current_site.title %> | <%= yield :title %></title>
+    <meta charset="utf-8"/>
+    <meta name="description" content="<%= current_site.description %>"/>
+```
+This is the rest of the `<head>` section. You can add tags if you need to
+```
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!--[if lt IE 9]>
+      <script src="//html5shim.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+    <%= csrf_meta_tag %>
+    <%= favicon_link_tag favicon(current_site) %>
+    <%= auto_discovery_link_tag(:rss, main_app.site_feed_url(format: 'rss'),  {:title => "#{current_site.title} - RSS"}) %>
+    <%= auto_discovery_link_tag(:atom, main_app.site_feed_url(format: 'atom'),  {:title => "#{current_site.title} - ATOM"}) %>
+    <%= render 'sites/shared/social_meta' %>
+    <%= yield :components_stylesheets %>
+    <%= stylesheet_link_tag '_webybar' %>
+    <%= stylesheet_link_tag 'weby-assets' %>
+    <%= yield :stylesheets %>
+    <%= render 'sites/shared/loadStyles' %>
+    <%= current_site.try(:head_html).try(:html_safe) %>
+  </head>
+```
+The first line of the `<body>` tag must be the WebyBar
+```
+  <body>
+    <%= render_webybar %>
+```
+Now for the rest of the body, you can render each placeholder yielding `:layout_<placeholder-name>`
+```
+    <div class='first_place'>
+      <%= yield :layout_first_place %>
+    </div>
+    <div id="wrapper" <%= "style=\"max-width: #{ @main_width }px\"".html_safe if @main_width %>>
+      <header>
+        <%= yield :layout_top %>
+        <div class="clear"> </div>
+      </header>
+      <section id="content">
+        <div class="container"><%= yield %></div>
+      </section>
+    </div>
+    <footer>
+      <%= yield :layout_bottom %>
+    </footer>
+```
+The `@main_width` variable is the site's width, defined in Settings.
+
+The javascripts must be place in the end of the `<body>` section.
+```
+    <%= javascript_include_tag "base" %>
+    <%= yield :javascripts %>
+  </body>
+</html>
+```
