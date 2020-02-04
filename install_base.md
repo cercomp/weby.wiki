@@ -117,7 +117,7 @@ If necessary, modify the file '.git/config'
 
 ## Starting the rails server
 <pre>
-$ rails s -p3000
+$ rails s -p 3000 -b lvh.me
 </pre>
 
 ## Checking in the browser
