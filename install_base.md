@@ -119,6 +119,10 @@ If necessary, modify the file '.git/config'
 <pre>
 $ rails s -p 3000 -b lvh.me
 </pre>
+OR
+<pre>
+$ rails s -p 3000 -b 0.0.0.0
+</pre>
 
 ## Checking in the browser
 
