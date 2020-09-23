@@ -5,6 +5,7 @@
 ### Installation
 * [[Installation from docker|using-docker]]
 * [[Installation from base system|install_base]]
+* [[Installation from docker in development|Installation-from-docker-in-development]]
 * [Configuring development environment (rbenv)](https://github.com/cercomp/weby/wiki/Simple-Ruby-Version-Management-(rbenv))
 * [Error: gem install rb-readline](https://github.com/cercomp/weby/wiki/rb-readline-problem)
 
