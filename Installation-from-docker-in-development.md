@@ -23,3 +23,5 @@ Caso você ainda não tenha o banco de dados, execute os seguintes comandos do r
 ou simplesmente
 
 `docker exec weby_ufg bundle exec rake db:setup`
+
+Após isso o sistema deverá estar acessível por meio do endereço http://localhost:3000
