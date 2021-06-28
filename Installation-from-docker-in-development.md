@@ -16,3 +16,7 @@ Caso você ainda não tenha o banco de dados, execute os seguintes comandos do r
 `docker exec weby_ufg bundle exec rake db:schema:load`
 
 `docker exec weby_ufg bundle exec rake db:seed`
+
+ou simplesmente
+
+`docker exec weby_ufg bundle exec rake db:setup`
