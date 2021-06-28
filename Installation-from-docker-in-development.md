@@ -9,6 +9,9 @@ Após a criação da imagem, crie o container:
 `docker-compose up -d`
 
 ## Criação do Banco de Dados
+
+Renomeie os arquivos database.yml.example e secrets.yml.example para database.yml e secrets.yml usando os comandos especificos do seu sistema operacional
+
 Caso você ainda não tenha o banco de dados, execute os seguintes comandos do rake para criá-lo:
 
 `docker exec weby_ufg bundle exec rake db:create`
