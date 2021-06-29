@@ -4,6 +4,8 @@ Passos criação de ambiente do Weby em desenvolvimento.
 
 Para execução em ambiente de desenvolvimento windows, por limitações do docker, é necessário, no mínimo ter a versão Windows 10 Pro, atualização 21H1.
 
+### Executando os comandos docker
+
 
 Para criar a imagem utilizando o código fonte, execute os seguinte comando:
 
